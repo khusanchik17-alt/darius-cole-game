@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <meta name="description" content="Los Pacifica: an original mobile open-world prototype built with Three.js." />
+  <title>Los Pacifica · Darius Cole</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="game-root"></div>
+
+  <div id="hud">
+    <div id="look-zone"></div>
+
+    <div id="hud-top">
+      <div id="clock">09:00</div>
+      <div id="quality-switch">
+        <button class="chip" data-quality="LOW">LOW</button>
+        <button class="chip" data-quality="MEDIUM">MED</button>
+        <button class="chip" data-quality="HIGH">HIGH</button>
+      </div>
+    </div>
+
+    <div id="joy-zone"><div id="joy-knob"></div></div>
+
+    <div id="action-pad">
+      <button class="btn" data-btn="lie">LIE</button>
+      <button class="btn" data-btn="sit">SIT</button>
+      <span class="spacer"></span>
+      <button class="btn" data-btn="punch">PUNCH</button>
+      <button class="btn" data-btn="jump">JUMP</button>
+      <button class="btn" data-btn="run">RUN</button>
+    </div>
+  </div>
+
+  <div id="loading" class="overlay">
+    <div class="panel">
+      <h1>LOS PACIFICA</h1>
+      <p id="loading-text">Loading Darius Cole…</p>
+      <div class="bar"><div id="loading-bar"></div></div>
+    </div>
+  </div>
+
+  <div id="error" class="overlay hidden">
+    <div class="panel">
+      <h2>Asset problem</h2>
+      <p id="error-text"></p>
+      <button id="error-close" class="chip">Continue</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
